@@ -1,5 +1,9 @@
+#one time
 git init
+
+#every time
 git add .
+
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/sumaya-jahan/my-first-github.git
